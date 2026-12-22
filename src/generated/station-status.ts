@@ -1,8 +1,8 @@
 export const meta = {
   "estaciones": 90,
   "equipos": 768,
-  "alertas": 111,
-  "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+  "alertas": 118,
+  "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
 } as const;
 
 export const stations = [
@@ -26,7 +26,7 @@ export const stations = [
     "equiposFuncionando": 3,
     "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -59,7 +59,7 @@ export const stations = [
     "equiposFuncionando": 2,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -70,7 +70,7 @@ export const stations = [
     "equiposFuncionando": 2,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -81,7 +81,7 @@ export const stations = [
     "equiposFuncionando": 1,
     "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:14:46-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -89,10 +89,10 @@ export const stations = [
     "idEstacion": 9,
     "nombreEstacion": "Acoyte",
     "totalEquipos": 6,
-    "equiposFuncionando": 5,
-    "equiposConFalla": 1,
+    "equiposFuncionando": 6,
+    "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -103,7 +103,7 @@ export const stations = [
     "equiposFuncionando": 5,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-19T08:46:28-03:00"
+    "ultimaActualizacion": "2026-12-22T04:52:48-03:00"
   },
   {
     "idLinea": 1,
@@ -111,10 +111,10 @@ export const stations = [
     "idEstacion": 11,
     "nombreEstacion": "Puan",
     "totalEquipos": 6,
-    "equiposFuncionando": 6,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 5,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T12:06:59-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -158,7 +158,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -169,7 +169,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -180,7 +180,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -191,7 +191,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 1,
@@ -202,7 +202,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -213,7 +213,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -224,7 +224,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -235,7 +235,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -246,7 +246,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -257,7 +257,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -268,7 +268,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -298,10 +298,10 @@ export const stations = [
     "idEstacion": 203,
     "nombreEstacion": "Uruguay",
     "totalEquipos": 5,
-    "equiposFuncionando": 5,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 4,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T10:51:13-03:00"
+    "ultimaActualizacion": "2026-12-22T05:59:40-03:00"
   },
   {
     "idLinea": 2,
@@ -309,10 +309,10 @@ export const stations = [
     "idEstacion": 205,
     "nombreEstacion": "Pasteur AMIA",
     "totalEquipos": 4,
-    "equiposFuncionando": 3,
-    "equiposConFalla": 1,
+    "equiposFuncionando": 4,
+    "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -367,7 +367,7 @@ export const stations = [
     "equiposFuncionando": 3,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T12:06:59-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -375,10 +375,10 @@ export const stations = [
     "idEstacion": 213,
     "nombreEstacion": "Tronador Villa Ortúzar",
     "totalEquipos": 6,
-    "equiposFuncionando": 6,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 5,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 2,
@@ -389,7 +389,7 @@ export const stations = [
     "equiposFuncionando": 17,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T22:53:02-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 3,
@@ -400,7 +400,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 3,
@@ -411,7 +411,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 3,
@@ -422,7 +422,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 3,
@@ -430,10 +430,10 @@ export const stations = [
     "idEstacion": 300,
     "nombreEstacion": "Retiro",
     "totalEquipos": 3,
-    "equiposFuncionando": 1,
-    "equiposConFalla": 2,
+    "equiposFuncionando": 0,
+    "equiposConFalla": 3,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T06:20:42-03:00"
+    "ultimaActualizacion": "2026-12-22T05:48:17-03:00"
   },
   {
     "idLinea": 3,
@@ -452,10 +452,10 @@ export const stations = [
     "idEstacion": 303,
     "nombreEstacion": "Diagonal Norte",
     "totalEquipos": 9,
-    "equiposFuncionando": 6,
-    "equiposConFalla": 3,
+    "equiposFuncionando": 5,
+    "equiposConFalla": 4,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T13:06:17-03:00"
+    "ultimaActualizacion": "2026-12-22T05:47:21-03:00"
   },
   {
     "idLinea": 3,
@@ -474,10 +474,10 @@ export const stations = [
     "idEstacion": 307,
     "nombreEstacion": "San Juan",
     "totalEquipos": 2,
-    "equiposFuncionando": 2,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 1,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T13:37:41-03:00"
+    "ultimaActualizacion": "2026-12-22T07:04:30-03:00"
   },
   {
     "idLinea": 3,
@@ -499,7 +499,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 4,
@@ -510,7 +510,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 4,
@@ -521,7 +521,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 4,
@@ -532,7 +532,7 @@ export const stations = [
     "equiposFuncionando": 3,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 4,
@@ -565,7 +565,7 @@ export const stations = [
     "equiposFuncionando": 2,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -573,10 +573,10 @@ export const stations = [
     "idEstacion": 404,
     "nombreEstacion": "Facultad de Medicina",
     "totalEquipos": 5,
-    "equiposFuncionando": 4,
-    "equiposConFalla": 1,
+    "equiposFuncionando": 5,
+    "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T12:58:15-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -587,7 +587,7 @@ export const stations = [
     "equiposFuncionando": 3,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T12:06:59-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -595,10 +595,10 @@ export const stations = [
     "idEstacion": 406,
     "nombreEstacion": "Agüero",
     "totalEquipos": 3,
-    "equiposFuncionando": 2,
-    "equiposConFalla": 1,
+    "equiposFuncionando": 3,
+    "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T19:38:16-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -609,7 +609,7 @@ export const stations = [
     "equiposFuncionando": 1,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T12:06:59-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -620,7 +620,7 @@ export const stations = [
     "equiposFuncionando": 5,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 4,
@@ -661,10 +661,10 @@ export const stations = [
     "idEstacion": 413,
     "nombreEstacion": "Juramento",
     "totalEquipos": 9,
-    "equiposFuncionando": 5,
-    "equiposConFalla": 4,
+    "equiposFuncionando": 6,
+    "equiposConFalla": 3,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 5,
@@ -675,7 +675,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 5,
@@ -686,7 +686,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 5,
@@ -697,7 +697,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 5,
@@ -708,7 +708,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 5,
@@ -719,7 +719,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 5,
@@ -760,10 +760,10 @@ export const stations = [
     "idEstacion": 503,
     "nombreEstacion": "Bolívar",
     "totalEquipos": 5,
-    "equiposFuncionando": 3,
-    "equiposConFalla": 2,
+    "equiposFuncionando": 1,
+    "equiposConFalla": 4,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T11:41:45-03:00"
   },
   {
     "idLinea": 5,
@@ -774,7 +774,7 @@ export const stations = [
     "equiposFuncionando": 3,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-19T08:46:28-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 5,
@@ -840,7 +840,7 @@ export const stations = [
     "equiposFuncionando": 1,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 5,
@@ -873,7 +873,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 6,
@@ -884,7 +884,7 @@ export const stations = [
     "equiposFuncionando": 0,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00"
   },
   {
     "idLinea": 6,
@@ -895,7 +895,7 @@ export const stations = [
     "equiposFuncionando": 10,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -903,10 +903,10 @@ export const stations = [
     "idEstacion": 602,
     "nombreEstacion": "Santa Fe - Carlos Jáuregui",
     "totalEquipos": 16,
-    "equiposFuncionando": 16,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 13,
+    "equiposConFalla": 3,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T14:05:13-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -928,7 +928,7 @@ export const stations = [
     "equiposFuncionando": 15,
     "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:38:52-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -936,10 +936,10 @@ export const stations = [
     "idEstacion": 605,
     "nombreEstacion": "Once – 30 de Diciembre",
     "totalEquipos": 13,
-    "equiposFuncionando": 11,
-    "equiposConFalla": 2,
+    "equiposFuncionando": 12,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -950,7 +950,7 @@ export const stations = [
     "equiposFuncionando": 6,
     "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T11:59:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -961,7 +961,7 @@ export const stations = [
     "equiposFuncionando": 9,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T15:38:52-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -972,7 +972,7 @@ export const stations = [
     "equiposFuncionando": 7,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00"
+    "ultimaActualizacion": "2026-12-22T04:49:03-03:00"
   },
   {
     "idLinea": 6,
@@ -983,7 +983,7 @@ export const stations = [
     "equiposFuncionando": 7,
     "equiposConFalla": 0,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T11:59:48-03:00"
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00"
   },
   {
     "idLinea": 6,
@@ -991,10 +991,10 @@ export const stations = [
     "idEstacion": 610,
     "nombreEstacion": "Parque Patricios",
     "totalEquipos": 7,
-    "equiposFuncionando": 7,
-    "equiposConFalla": 0,
+    "equiposFuncionando": 6,
+    "equiposConFalla": 1,
     "equiposFueraDeHorario": 0,
-    "ultimaActualizacion": "2026-12-20T19:38:16-03:00"
+    "ultimaActualizacion": "2026-12-22T04:49:03-03:00"
   }
 ] as const;
 
@@ -1546,11 +1546,11 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Acoyte",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
-    "funcionando": 3,
+    "funcionando": 4,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 0,
     "devices": [
       {
         "nombre": "Ascensor N°1(Norte) :Andén sentido Plaza de Mayo - Av.Rivadavia 4963",
@@ -1567,8 +1567,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N° 5: Andén sentido San Pedrito -  Av. Rivadavia 4994",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°4: Av. Rivadavia 4994 - Hall boletería Andén sentido San Pedrito",
@@ -1582,7 +1582,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Alberti",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -1593,7 +1593,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Carabobo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 7,
     "funcionando": 7,
     "fueraDeHorario": 0,
@@ -1647,7 +1647,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Castro Barros",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -1663,7 +1663,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1:  Andén sentido a San Pedrito a Av. Rivadavia  3924",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -1671,17 +1671,17 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Congreso",
-    "ultimaActualizacion": "2026-12-21T08:38:44-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
-    "funcionando": 3,
+    "funcionando": 4,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 0,
     "devices": [
       {
         "nombre": "Ascensor N°1 (Norte): Andén -  Av. Rivadavia 1841",
         "tipo": "ascensor",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T08:38:44-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T07:12:00-03:00"
       },
       {
         "nombre": "Ascensor N°2 (Sur): Andén sentido San Pedrito - Av. Rivadavia 1802 (y Entre Ríos)",
@@ -1693,13 +1693,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°3: Andén sentido Plaza de Mayo - Av. Rivadavia 1815",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°4: Andén sentido San Pedrito - Av.Rivadavia  y Combate de los Pozos",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -1707,7 +1707,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Congreso - Pdte. Dr. Raúl Alfonsín",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -1718,7 +1718,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Lima",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -1736,7 +1736,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Loria",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -1752,7 +1752,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Andén sentido San Pedrito - Av. Rivadavia  3466",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -1760,7 +1760,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Pasco",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -1771,7 +1771,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Perú",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -1799,7 +1799,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°2: Av.de Mayo 556 a Hall boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -1807,7 +1807,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Piedras",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -1825,7 +1825,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Plaza de Mayo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -1843,7 +1843,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Plaza De Miserere",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -1854,23 +1854,23 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Plaza Miserere",
-    "ultimaActualizacion": "2026-12-20T22:53:02-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
-    "funcionando": 6,
+    "funcionando": 5,
     "fueraDeHorario": 0,
-    "conFalla": 0,
+    "conFalla": 1,
     "devices": [
       {
         "nombre": "Escalera N° 8: Estación Once Línea Sarmiento - túnel oeste de galería comercial",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T22:53:02-03:00"
+        "fechaActualizacion": "2026-12-22T04:52:48-03:00"
       },
       {
         "nombre": "Escalera N°6:  Sudeste de andén -  pasillo este",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-15T22:26:35-03:00"
+        "fechaActualizacion": "2026-12-22T04:52:48-03:00"
       },
       {
         "nombre": "Escalera N°7: Sudoeste de andén  - pasillo este",
@@ -1882,7 +1882,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°9: Túnel oeste de galería Comercial - estación Once Línea Sarmiento",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T05:35:44-03:00"
+        "fechaActualizacion": "2026-12-22T04:52:48-03:00"
       },
       {
         "nombre": "Escalera Q.E 10: Andén a Plaza de Mayo – Pasillo y Galería Comercial",
@@ -1893,8 +1893,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera Q.O 11: Andén a San Pedrito - Pasillo y Galería Comercial",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -1902,7 +1902,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Primera Junta",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 5,
     "funcionando": 5,
     "fueraDeHorario": 0,
@@ -1918,7 +1918,7 @@ export const stationAccessibility = [
         "nombre": "Ascensor N°2: Andén sentido a San Pedrito - Hall boletería",
         "tipo": "ascensor",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-05T22:47:44-03:00"
+        "fechaActualizacion": "2026-12-22T04:52:48-03:00"
       },
       {
         "nombre": "Escalera N°1 (ext.): Vestíbulo  - Plazoleta Primera Junta (Av. Rivadavia 5400)",
@@ -1944,11 +1944,11 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Puan",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
-    "funcionando": 6,
+    "funcionando": 5,
     "fueraDeHorario": 0,
-    "conFalla": 0,
+    "conFalla": 1,
     "devices": [
       {
         "nombre": "Ascensor N°1: Hall Boletería – Superficie (Av. Rivadavia 5951)",
@@ -1972,13 +1972,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1(ext): Hall Boletería – Superficie (Av. Rivadavia 5896)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°2: Andén - vestíbulo",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T08:00:37-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T04:52:48-03:00"
       },
       {
         "nombre": "Escalera N°3: Andén - vestíbulo",
@@ -1992,7 +1992,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Rio De Janeiro",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2003,7 +2003,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "Saenz Peña",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -2013,13 +2013,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Andén sentido Plaza de Mayo -  Av. de Mayo 1423",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°2: Andén sentido San Pedrito -  Av. de Mayo 1470",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -2027,7 +2027,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "San José de Flores",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 7,
     "funcionando": 7,
     "fueraDeHorario": 0,
@@ -2081,7 +2081,7 @@ export const stationAccessibility = [
     "idLinea": 1,
     "nombreLinea": "Línea A",
     "nombreEstacion": "San Pedrito",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 5,
     "funcionando": 5,
     "fueraDeHorario": 0,
@@ -2123,7 +2123,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Almagro - Medrano",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2134,7 +2134,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Ángel Gallardo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -2152,7 +2152,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "C. Pellegrini",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2235,7 +2235,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Callao - Maestro Alfredo Bravo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2246,7 +2246,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Carlos Gardel",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 8,
     "funcionando": 5,
     "fueraDeHorario": 0,
@@ -2342,7 +2342,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "De Los Incas - Pque. Chas",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2401,7 +2401,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Dorrego",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -2419,7 +2419,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Echeverría",
-    "ultimaActualizacion": "2026-12-19T13:49:19-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -2447,7 +2447,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Vestíbulo - Av. Triunvirato 4272",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-19T08:46:28-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°2: Entrepiso - vestbulo",
@@ -2485,7 +2485,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Echeverría - Mártires Palotinos",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2496,7 +2496,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Federico Lacroze",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
     "funcionando": 6,
     "fueraDeHorario": 0,
@@ -2506,7 +2506,7 @@ export const stationAccessibility = [
         "nombre": "Escalera HALL : Hall Línea Urquiza - Andén Línea B (Sentido Alem)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-09-20T09:27:24-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°1: Andén sentido Rosas - Av. Guzmán/Estación Línea Urquiza",
@@ -2536,7 +2536,7 @@ export const stationAccessibility = [
         "nombre": "Escalera SO: Ascendente de Andén sentido Rosas - Av. Guzmán/Estación Línea Urquiza",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -2544,7 +2544,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Florida",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 8,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -2604,7 +2604,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Juan Manuel de Rosas Villa Urquiza",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 31,
     "funcionando": 31,
     "fueraDeHorario": 0,
@@ -2614,7 +2614,7 @@ export const stationAccessibility = [
         "nombre": "Ascensor N°1: Hall de boletería este a Triunvirato 5100 (Exterior) Lado este",
         "tipo": "ascensor",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Ascensor N°1: Vestíbulo - Av. Triunvirato 5100",
@@ -2802,7 +2802,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Leandro N. Alem",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -2826,7 +2826,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Malabia - Osvaldo Pugliese",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -2879,11 +2879,11 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Pasteur AMIA",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 8,
-    "funcionando": 6,
+    "funcionando": 7,
     "fueraDeHorario": 0,
-    "conFalla": 2,
+    "conFalla": 1,
     "devices": [
       {
         "nombre": "Escalera N° 12: Descendente de hall boletería - Andén sur (Sentido Rosas)",
@@ -2894,8 +2894,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°10: Ascendente de andén (Sentido Rosas) - Hall boletería",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°10: Vestíbulo - Andén sentido Alem",
@@ -2907,7 +2907,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°11: Descendente de Vestíbulo - Andén (sentido Alem)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°11: Vestíbulo - Andén sentido Rosas",
@@ -2931,7 +2931,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°9: Ascendente de andén (Sentido Alem) - Hall boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -2939,7 +2939,7 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Pueyrredón",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 10,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -3011,11 +3011,11 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Tronador Villa Ortúzar",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 10,
-    "funcionando": 9,
+    "funcionando": 8,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 2,
     "devices": [
       {
         "nombre": "Ascensor N°1: Vestíbulo - Tronador 750",
@@ -3038,8 +3038,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°1: Ascendente Andén central - Av.Triunvirato  3101",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°2: Andén Central - Av.Triunvirato 3174",
@@ -3051,7 +3051,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°2: Descendente Av.Triunvirato 3174 - Hall central boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       },
       {
         "nombre": "Escalera N°3:  Ascendente de Andén central - Hall boletería",
@@ -3083,17 +3083,17 @@ export const stationAccessibility = [
     "idLinea": 2,
     "nombreLinea": "Línea B",
     "nombreEstacion": "Uruguay",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
-    "funcionando": 6,
+    "funcionando": 5,
     "fueraDeHorario": 0,
-    "conFalla": 0,
+    "conFalla": 1,
     "devices": [
       {
         "nombre": "Ascensor N°1:  Vestíbulo - Av. Corrientes 1401",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T10:51:13-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T05:59:40-03:00"
       },
       {
         "nombre": "Ascensor N°1: Vestíbulo - Av. Corrientes 1401",
@@ -3131,7 +3131,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Av. De Mayo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -3142,17 +3142,17 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Avenida de Mayo",
-    "ultimaActualizacion": "2026-12-20T13:06:17-03:00",
+    "ultimaActualizacion": "2026-12-22T05:47:21-03:00",
     "total": 3,
-    "funcionando": 2,
+    "funcionando": 1,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 2,
     "devices": [
       {
         "nombre": "Escalera N°1 (ext.): Vestíbulo -  Bernardo de Irigoyen 22",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T13:06:17-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T05:47:21-03:00"
       },
       {
         "nombre": "Escalera N°10: Andén sentido Retiro  - Vestíbulo y combinación Línea A sentido a Plaza de Mayo",
@@ -3172,7 +3172,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Constitución",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
     "funcionando": 5,
     "fueraDeHorario": 0,
@@ -3220,11 +3220,11 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Diagonal Norte",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 11,
-    "funcionando": 6,
+    "funcionando": 5,
     "fueraDeHorario": 0,
-    "conFalla": 5,
+    "conFalla": 6,
     "devices": [
       {
         "nombre": "Ascensor N°1: Cerrado por modernización de medio de elevación.",
@@ -3265,8 +3265,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°13: Andén - vestíbulo y combinación Línea D (sentido a Congreso de Tucumán)",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T08:00:37-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T05:47:21-03:00"
       },
       {
         "nombre": "Escalera N°20: Vestíbulo - Sarmiento 861",
@@ -3328,7 +3328,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Independencia",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -3358,7 +3358,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Lavalle",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 7,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -3442,7 +3442,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Moreno",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -3453,17 +3453,17 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "Retiro",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
-    "funcionando": 4,
+    "funcionando": 3,
     "fueraDeHorario": 0,
-    "conFalla": 2,
+    "conFalla": 3,
     "devices": [
       {
         "nombre": "Ascensor N°1: De hall FFCC Mitre a hall de boletería",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T05:48:17-03:00"
       },
       {
         "nombre": "Ascensor N°1: Vestíbulo - Línea Mitre",
@@ -3501,11 +3501,11 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "San Juan",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
-    "funcionando": 2,
+    "funcionando": 1,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 2,
     "devices": [
       {
         "nombre": "Escalera N°3: Andén sentido Constitución - Vestíbulo",
@@ -3516,8 +3516,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°4: Andén sentido Retiro.",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T13:06:17-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T07:04:30-03:00"
       },
       {
         "nombre": "Escalera N°4: Andén sentido Retiro.  Cerrada por renovación de medio de elevación.",
@@ -3531,7 +3531,7 @@ export const stationAccessibility = [
     "idLinea": 3,
     "nombreLinea": "Línea C",
     "nombreEstacion": "San Martin",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -3542,7 +3542,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "9 de Julio",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -3566,17 +3566,23 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Agüero",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
-    "total": 3,
-    "funcionando": 2,
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
+    "total": 4,
+    "funcionando": 4,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 0,
     "devices": [
+      {
+        "nombre": "Escalera Ext: Cerrada por obras en la estación",
+        "tipo": "escalera",
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
+      },
       {
         "nombre": "Escalera Ext: Vestíbulo - Av. Santa Fe 2915",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-12T08:21:53-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2023-12-19T13:45:51-03:00"
       },
       {
         "nombre": "Escalera N°11: Andén sentido Catedral - vestíbulo",
@@ -3596,7 +3602,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Bulnes",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -3606,7 +3612,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Boletería  - Av. Santa Fe 3256",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -3614,7 +3620,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Callao",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -3630,7 +3636,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Vestíbulo norte - Av. Córdoba 1811",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -3638,7 +3644,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Catedral",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -3660,7 +3666,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Andén -  Av. Roque Sáenz Peña y Florida (Exterior)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:43:00-03:00"
       }
     ]
   },
@@ -3668,7 +3674,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Congreso De Tucuman",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -3739,17 +3745,17 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Facultad de Medicina",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 5,
-    "funcionando": 4,
+    "funcionando": 5,
     "fueraDeHorario": 0,
-    "conFalla": 1,
+    "conFalla": 0,
     "devices": [
       {
         "nombre": "Ascensor N°1: Andén sentido Catedral - Av. Córdoba 2161",
         "tipo": "ascensor",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T12:58:15-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T05:45:52-03:00"
       },
       {
         "nombre": "Ascensor N°2:  Andén sentido C. de Tucumán - Av. Córdoba 2160",
@@ -3761,19 +3767,19 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1 Ext: Vestíbulo - Av. Córdoba y Pte. Uriburu",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T16:27:19-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°7: Andén sentido Catedral - Vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°8: Andén sentido C. de Tucumán - Vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -3781,7 +3787,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "José Hernández",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -3847,11 +3853,11 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Juramento",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
-    "funcionando": 5,
+    "funcionando": 6,
     "fueraDeHorario": 0,
-    "conFalla": 4,
+    "conFalla": 3,
     "devices": [
       {
         "nombre": "Ascensor N°1: Vestíbulo - Av. Cabildo 2043.",
@@ -3886,20 +3892,20 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°38: Boletería - Av. Cabildo 2040",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-21T22:11:57-03:00"
       },
       {
         "nombre": "Escalera N°39: Boletería - Av. Cabildo 2025",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-21T22:11:57-03:00"
       },
       {
         "nombre": "Escalera N°40: Av. Cabildo 2076 - Boletería",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°41: Av. Cabildo 2077 - Boletería",
@@ -3913,7 +3919,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Ministro Carranza",
-    "ultimaActualizacion": "2026-12-21T05:39:00-03:00",
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00",
     "total": 8,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -3935,37 +3941,37 @@ export const stationAccessibility = [
         "nombre": "Escalera N°21: Vestíbulo - Andén sentido Catedral",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°22: Vestíbulo - Andén sentido Congreso de Tucumán",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°23: Andén sentido Catedral - vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°24: Andén sentido Congreso de Tucumán - Vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°25: Vestíbulo - Entrepiso de salida sur",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°26: Pasillo noreste - Entrepiso noreste (Boletería)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -3973,7 +3979,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Ministro Carranza - Miguel Abuelo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -3984,7 +3990,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Olleros",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
     "funcionando": 4,
     "fueraDeHorario": 0,
@@ -4020,7 +4026,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Palermo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -4050,7 +4056,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Plaza Italia",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 6,
     "funcionando": 6,
     "fueraDeHorario": 0,
@@ -4060,7 +4066,7 @@ export const stationAccessibility = [
         "nombre": "Escalera Ext: Vestíbulo este - Av. Santa Fe 4026",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°13:  Andén central - vestíbulo este",
@@ -4098,7 +4104,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Pueyrredón",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -4108,13 +4114,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1 Ext: Túnel de combinación- Av Santa Fe 2516",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°10: Andén central - Vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-19T08:46:28-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°9: Ascendente de andén central a hall boletería este",
@@ -4134,7 +4140,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "R.Scalabrini Ortiz",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4145,7 +4151,7 @@ export const stationAccessibility = [
     "idLinea": 4,
     "nombreLinea": "Línea D",
     "nombreEstacion": "Tribunales – Teatro Colón",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
     "funcionando": 5,
     "fueraDeHorario": 0,
@@ -4211,7 +4217,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Av. La Plata",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -4235,7 +4241,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Belgrano",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -4245,19 +4251,19 @@ export const stationAccessibility = [
         "nombre": "Escalera N°5: Andén sentido Retiro - Boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-19T08:46:28-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°6: Andén sentido Virreyes - Boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-19T08:46:28-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°8: Andén sentido Virreyes - Boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-19T08:46:28-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -4265,7 +4271,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Boedo",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -4283,23 +4289,23 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Bolívar",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 5,
-    "funcionando": 3,
+    "funcionando": 1,
     "fueraDeHorario": 0,
-    "conFalla": 2,
+    "conFalla": 4,
     "devices": [
       {
         "nombre": "Escalera Ext: Vestíbulo este - Julio A. Roca 508 (y Bolívar)",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-21T22:11:57-03:00"
       },
       {
         "nombre": "Escalera N°1: Andén Central - Vestíbulo este",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T04:49:03-03:00"
       },
       {
         "nombre": "Escalera N°2: Vestíbulo este - Andén Central",
@@ -4310,8 +4316,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°3: Andén Central - Vestíbulo oeste",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T11:41:45-03:00"
       },
       {
         "nombre": "Escalera N°4: Vestíbulo oeste - andén central",
@@ -4325,7 +4331,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Catalinas",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 10,
     "funcionando": 6,
     "fueraDeHorario": 0,
@@ -4397,7 +4403,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Correo Central",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 15,
     "funcionando": 13,
     "fueraDeHorario": 0,
@@ -4499,7 +4505,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Emilio Mitre",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -4509,7 +4515,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°7: Andén sentido Virreyes - Hall Boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -4541,7 +4547,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Entre Rios - Rodolfo Walsh",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4582,7 +4588,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Independencia",
-    "ultimaActualizacion": "2026-12-20T12:06:59-03:00",
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00",
     "total": 3,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -4598,13 +4604,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°10: Andén Central - Vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°9: Vestíbulo - Andén Central",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T12:06:59-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -4612,7 +4618,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Independencia - Beata Mama Antula",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4623,7 +4629,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Jose Maria Moreno",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4634,7 +4640,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Jujuy",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 3,
     "funcionando": 3,
     "fueraDeHorario": 0,
@@ -4664,7 +4670,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Medalla Milagrosa",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 4,
     "funcionando": 4,
     "fueraDeHorario": 0,
@@ -4700,7 +4706,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Moreno",
-    "ultimaActualizacion": "2026-12-18T08:00:37-03:00",
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -4716,7 +4722,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°25: Andén sentido Retiro - Boletería",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T08:00:37-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -4724,7 +4730,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Pichincha",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -4748,7 +4754,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Plaza De Los Virreyes - Eva Perón",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4759,7 +4765,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Retiro",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 14,
     "funcionando": 11,
     "fueraDeHorario": 0,
@@ -4855,7 +4861,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "San José",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 2,
     "funcionando": 2,
     "fueraDeHorario": 0,
@@ -4879,7 +4885,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Urquiza",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -4890,7 +4896,7 @@ export const stationAccessibility = [
     "idLinea": 5,
     "nombreLinea": "Línea E",
     "nombreEstacion": "Varela",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 1,
     "funcionando": 1,
     "fueraDeHorario": 0,
@@ -4908,7 +4914,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Caseros",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 7,
     "funcionando": 7,
     "fueraDeHorario": 0,
@@ -4948,13 +4954,13 @@ export const stationAccessibility = [
         "nombre": "Escalera N°3: Vestíbulo - Av. Jujuy 2110",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°4: Vestíbulo - Av. Jujuy 2180",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -4962,7 +4968,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Córdoba",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
     "funcionando": 9,
     "fueraDeHorario": 0,
@@ -5028,7 +5034,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Corrientes",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 16,
     "funcionando": 15,
     "fueraDeHorario": 0,
@@ -5061,20 +5067,20 @@ export const stationAccessibility = [
       {
         "nombre": "Ascensor N°5:Andén a Hospitales – Entrepiso combinación L/B sentido Alem",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T22:53:02-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Ascensor N°6: Hall  - Combinación con Línea B sentido a J.M. de Rosas",
         "tipo": "ascensor",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:38:52-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T07:51:17-03:00"
       },
       {
         "nombre": "Escalera N°1: Vestíbulo - Av. Pueyrredón 585",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°10: Andén sentido Hospitales - Entrepiso",
@@ -5178,7 +5184,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Facultad De Derecho - Julieta Lanteri",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -5189,7 +5195,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Hospitales",
-    "ultimaActualizacion": "2026-12-20T11:59:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:38:55-03:00",
     "total": 6,
     "funcionando": 6,
     "fueraDeHorario": 0,
@@ -5217,7 +5223,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Andén - vestíbulo",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°2: Andén no operativo - vestíbulo",
@@ -5237,7 +5243,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Hospitales - Ringo Bonavena",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 0,
     "funcionando": 0,
     "fueraDeHorario": 0,
@@ -5248,7 +5254,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Humberto 1°",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 10,
     "funcionando": 10,
     "fueraDeHorario": 0,
@@ -5294,7 +5300,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°3: Entrepiso central a Boletería del lado combinación con Línea E",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T04:49:03-03:00"
       },
       {
         "nombre": "Escalera N°4: Entrepiso - Boletería que da a la calle Humberto 1°",
@@ -5306,7 +5312,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°5: ascendente a boleteria a Av. Jujuy 1148",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°5: Boletería que da a la calle Humberto 1° a Av. Jujuy 1148",
@@ -5320,7 +5326,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Inclán Mezquita Al Ahmad",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 8,
     "funcionando": 8,
     "fueraDeHorario": 0,
@@ -5360,7 +5366,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°3: Boletería del lado calle Inclán a Av. Jujuy 1691",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-21T05:39:00-03:00"
+        "fechaActualizacion": "2026-12-22T04:49:03-03:00"
       },
       {
         "nombre": "Escalera N°4: Ascendende boleteria a Av. Jujuy 1600",
@@ -5380,7 +5386,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Las Heras",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 10,
     "funcionando": 10,
     "fueraDeHorario": 0,
@@ -5444,7 +5450,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°6: Hall Boletería - Plaza Teniente General Mitre (Av. Las Heras y Av. Pueyrredón)",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T08:00:37-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   },
@@ -5452,11 +5458,11 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Once – 30 de Diciembre",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 19,
-    "funcionando": 16,
+    "funcionando": 17,
     "fueraDeHorario": 0,
-    "conFalla": 3,
+    "conFalla": 2,
     "devices": [
       {
         "nombre": "Ascensor N°1: Hall Boletería - Av. Pueyrredón 71",
@@ -5479,8 +5485,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°1: Andén sentido Hospitales - Entrepiso",
         "tipo": "escalera",
-        "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "estado": "funcionando",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°10: Hall Boletería - Entrepiso",
@@ -5516,7 +5522,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°4: Andén sentido a Facultad - Entrepiso",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-13T00:07:19-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°4: Andén sentido Hospitales - Entrepiso",
@@ -5564,7 +5570,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°9: Ascendente entrepiso - Av. Pueyrredón esquina Bmé. Mitre",
         "tipo": "escalera",
         "estado": "con-falla",
-        "fechaActualizacion": "2026-12-21T15:44:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°9: Entrepiso - Av. Pueyrredón esquina Bmé. Mitre",
@@ -5578,11 +5584,11 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Parque Patricios",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 7,
-    "funcionando": 7,
+    "funcionando": 6,
     "fueraDeHorario": 0,
-    "conFalla": 0,
+    "conFalla": 1,
     "devices": [
       {
         "nombre": "Ascensor N°1: Andén sentido Hospitales - Vestíbulo",
@@ -5599,8 +5605,8 @@ export const stationAccessibility = [
       {
         "nombre": "Ascensor N°3: Vestíbulo - Monteagudo 28 (y Av. Caseros)",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T19:38:16-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T04:49:03-03:00"
       },
       {
         "nombre": "Escalera N°1:Vestíbulo -  Plaza Parque de los Patricios",
@@ -5632,11 +5638,11 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Santa Fe - Carlos Jáuregui",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 16,
-    "funcionando": 16,
+    "funcionando": 13,
     "fueraDeHorario": 0,
-    "conFalla": 0,
+    "conFalla": 3,
     "devices": [
       {
         "nombre": "Ascensor N°1: Entrepiso - Andén",
@@ -5659,8 +5665,8 @@ export const stationAccessibility = [
       {
         "nombre": "Ascensor N°4: Entrepiso - Andén sentido Hospitales",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-11-28T17:30:06-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Ascensor N°5: Vestíbulo - Av. Santa Fe 2409",
@@ -5677,8 +5683,8 @@ export const stationAccessibility = [
       {
         "nombre": "Ascensor N°7:  Pasillo combinación - Andén Línea D",
         "tipo": "ascensor",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-05T17:12:51-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°1: Andén sentido Facultad - Entrepiso",
@@ -5690,7 +5696,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°2: Entrepiso - Andén sentido Hospitales",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-13T15:13:55-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°3: Andén sentido Facultad - vestíbulo",
@@ -5731,8 +5737,8 @@ export const stationAccessibility = [
       {
         "nombre": "Escalera N°9: Pasillo de combinación - Andén Pueyrredón Línea D",
         "tipo": "escalera",
-        "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T01:50:48-03:00"
+        "estado": "con-falla",
+        "fechaActualizacion": "2026-12-21T22:11:57-03:00"
       }
     ]
   },
@@ -5740,7 +5746,7 @@ export const stationAccessibility = [
     "idLinea": 6,
     "nombreLinea": "Línea H",
     "nombreEstacion": "Venezuela",
-    "ultimaActualizacion": "2026-12-21T15:44:48-03:00",
+    "ultimaActualizacion": "2026-12-22T12:43:00-03:00",
     "total": 9,
     "funcionando": 7,
     "fueraDeHorario": 0,
@@ -5768,7 +5774,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°1: Vestíbulo - Av. Jujuy 425",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-18T07:12:33-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°2: Vestíbulo - Jujuy 420",
@@ -5786,7 +5792,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°3 :  Andén - Vestíbulo sentido Facultad de Derecho",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       },
       {
         "nombre": "Escalera N°3 :  Andén - Vestíbulo sentido Facultad de Medicina",
@@ -5798,7 +5804,7 @@ export const stationAccessibility = [
         "nombre": "Escalera N°4: Andén - Vestíbulo sentido Hospitales",
         "tipo": "escalera",
         "estado": "funcionando",
-        "fechaActualizacion": "2026-12-20T11:59:48-03:00"
+        "fechaActualizacion": "2026-12-22T12:38:55-03:00"
       }
     ]
   }
@@ -5814,7 +5820,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5825,7 +5831,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5836,7 +5842,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5847,7 +5853,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5858,7 +5864,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5869,7 +5875,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5880,7 +5886,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5891,7 +5897,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5902,7 +5908,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5913,7 +5919,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5924,7 +5930,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5935,7 +5941,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5946,7 +5952,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5957,7 +5963,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5968,7 +5974,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5979,7 +5985,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -5990,7 +5996,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -6001,7 +6007,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -6012,7 +6018,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 1,
@@ -6023,7 +6029,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6034,7 +6040,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6045,7 +6051,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6056,7 +6062,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6067,7 +6073,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6078,7 +6084,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6089,7 +6095,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6100,7 +6106,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6111,7 +6117,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6122,7 +6128,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6133,7 +6139,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6144,7 +6150,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6155,7 +6161,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6166,7 +6172,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6177,7 +6183,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6188,7 +6194,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6199,7 +6205,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6210,7 +6216,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6221,7 +6227,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6232,7 +6238,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6243,7 +6249,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6254,7 +6260,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6265,7 +6271,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 2,
@@ -6276,7 +6282,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6287,7 +6293,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6298,7 +6304,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6309,7 +6315,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6320,7 +6326,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6331,7 +6337,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6342,7 +6348,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6353,7 +6359,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6364,7 +6370,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6375,7 +6381,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6386,7 +6392,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6397,7 +6403,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 3,
@@ -6408,7 +6414,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6419,7 +6425,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6430,7 +6436,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6441,7 +6447,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6452,7 +6458,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6463,7 +6469,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6474,7 +6480,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6485,7 +6491,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6496,7 +6502,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6507,7 +6513,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6518,7 +6524,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6529,7 +6535,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6540,7 +6546,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6551,7 +6557,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6562,7 +6568,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6573,7 +6579,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6584,7 +6590,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6595,7 +6601,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 4,
@@ -6606,7 +6612,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6617,7 +6623,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6628,7 +6634,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6639,7 +6645,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6650,7 +6656,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6661,7 +6667,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6672,7 +6678,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6683,7 +6689,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6694,7 +6700,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6705,7 +6711,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6716,7 +6722,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6727,7 +6733,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6738,7 +6744,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6749,7 +6755,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6760,7 +6766,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6771,7 +6777,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6782,7 +6788,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6793,7 +6799,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6804,7 +6810,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6815,7 +6821,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6826,7 +6832,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6837,7 +6843,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 5,
@@ -6848,7 +6854,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6859,7 +6865,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6870,7 +6876,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6881,7 +6887,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6892,7 +6898,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6903,7 +6909,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6914,7 +6920,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6925,7 +6931,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6936,7 +6942,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6947,7 +6953,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6958,7 +6964,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6969,7 +6975,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6980,7 +6986,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -6991,7 +6997,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   },
   {
     "idLinea": 6,
@@ -7002,7 +7008,7 @@ export const stationHistory = [
     "daysWithAnyFailure": 0,
     "currentWithoutAccessStreak": 0,
     "currentFailureStreak": 0,
-    "lastDate": "2026-12-21"
+    "lastDate": "2026-12-22"
   }
 ] as const;
 
@@ -7011,8 +7017,8 @@ export const averageEntryClosures = {
   "totalStations": 109,
   "daysTracked": 365,
   "totalStationDaysTracked": 39785,
-  "totalStationDaysWithClosedEntry": 19747,
-  "averageClosedEntryShare": 0.4963428427799422,
+  "totalStationDaysWithClosedEntry": 19731,
+  "averageClosedEntryShare": 0.4959406811612417,
   "lines": [
     {
       "idLinea": 1,
@@ -7043,8 +7049,8 @@ export const averageEntryClosures = {
       "nombreLinea": "Línea D",
       "stations": 18,
       "daysTracked": 365,
-      "daysWithClosedEntry": 4369,
-      "averageClosedEntryShare": 0.6649923896499239
+      "daysWithClosedEntry": 4353,
+      "averageClosedEntryShare": 0.6625570776255708
     },
     {
       "idLinea": 5,
@@ -7655,7 +7661,7 @@ export const lineAccessibilityTrend = [
       },
       {
         "month": "2024-01",
-        "value": 78.31541218637993
+        "value": 78.13620071684588
       },
       {
         "month": "2024-02",
@@ -7663,31 +7669,31 @@ export const lineAccessibilityTrend = [
       },
       {
         "month": "2024-03",
-        "value": 71.86379928315412
-      },
-      {
-        "month": "2024-04",
-        "value": 61.48148148148148
-      },
-      {
-        "month": "2024-05",
-        "value": 56.98924731182796
-      },
-      {
-        "month": "2024-06",
-        "value": 68.51851851851852
-      },
-      {
-        "month": "2024-07",
         "value": 70.96774193548387
       },
       {
+        "month": "2024-04",
+        "value": 59.44444444444444
+      },
+      {
+        "month": "2024-05",
+        "value": 56.272401433691755
+      },
+      {
+        "month": "2024-06",
+        "value": 68.14814814814815
+      },
+      {
+        "month": "2024-07",
+        "value": 70.60931899641577
+      },
+      {
         "month": "2024-08",
-        "value": 67.38351254480287
+        "value": 65.77060931899642
       },
       {
         "month": "2024-09",
-        "value": 64.62962962962962
+        "value": 63.70370370370371
       },
       {
         "month": "2024-10",
@@ -7699,11 +7705,11 @@ export const lineAccessibilityTrend = [
       },
       {
         "month": "2024-12",
-        "value": 68.81720430107528
+        "value": 68.63799283154121
       },
       {
         "month": "2025-01",
-        "value": 61.648745519713266
+        "value": 61.469534050179206
       },
       {
         "month": "2025-02",
@@ -7711,19 +7717,19 @@ export const lineAccessibilityTrend = [
       },
       {
         "month": "2025-03",
-        "value": 66.12903225806451
+        "value": 65.41218637992831
       },
       {
         "month": "2025-04",
-        "value": 57.77777777777777
+        "value": 57.407407407407405
       },
       {
         "month": "2025-05",
-        "value": 63.620071684587806
+        "value": 62.903225806451616
       },
       {
         "month": "2025-06",
-        "value": 62.40740740740741
+        "value": 62.03703703703704
       },
       {
         "month": "2025-07",
@@ -7731,7 +7737,7 @@ export const lineAccessibilityTrend = [
       },
       {
         "month": "2025-08",
-        "value": 65.94982078853047
+        "value": 65.41218637992831
       },
       {
         "month": "2025-09",
@@ -8058,11 +8064,10 @@ export const lineAccessibilityTrend = [
 export const lineDHeatmap = {
   "nombreLinea": "Línea D",
   "serviceWindow": "08:00-20:00 UTC-3",
-  "startDate": "2026-06-23",
-  "endDate": "2026-12-21",
+  "startDate": "2026-06-24",
+  "endDate": "2026-12-22",
   "maxOutages": 2,
   "dates": [
-    "2026-06-23",
     "2026-06-24",
     "2026-06-25",
     "2026-06-26",
@@ -8243,18 +8248,14 @@ export const lineDHeatmap = {
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "stations": [
     {
       "nombreEstacion": "Catedral",
       "totalEquipos": 2,
       "days": [
-        {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 2
-        },
         {
           "date": "2026-06-24",
           "outages": 0,
@@ -9157,6 +9158,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 2
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 2
         }
@@ -9167,11 +9173,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -10073,6 +10074,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -10083,11 +10089,6 @@ export const lineDHeatmap = {
       "totalEquipos": 1,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 1,
-          "totalEquipos": 1
-        },
-        {
           "date": "2026-06-24",
           "outages": 1,
           "totalEquipos": 1
@@ -10989,6 +10990,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 1
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 1
         }
@@ -10999,11 +11005,6 @@ export const lineDHeatmap = {
       "totalEquipos": 1,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 1
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 1
@@ -11905,6 +11906,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 1
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 1
         }
@@ -11915,11 +11921,6 @@ export const lineDHeatmap = {
       "totalEquipos": 2,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 2
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 2
@@ -12821,6 +12822,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 1,
+          "totalEquipos": 2
+        },
+        {
+          "date": "2026-12-22",
           "outages": 1,
           "totalEquipos": 2
         }
@@ -12831,11 +12837,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -13737,6 +13738,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -13747,11 +13753,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -14653,6 +14654,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -14663,11 +14669,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -15569,6 +15570,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -15579,11 +15585,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -16485,6 +16486,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -16495,11 +16501,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -17401,6 +17402,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -17411,11 +17417,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -18317,6 +18318,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -18327,11 +18333,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -19233,6 +19234,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -19243,11 +19249,6 @@ export const lineDHeatmap = {
       "totalEquipos": 0,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 0
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 0
@@ -20149,6 +20150,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 0
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 0
         }
@@ -20159,11 +20165,6 @@ export const lineDHeatmap = {
       "totalEquipos": 3,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 0,
-          "totalEquipos": 3
-        },
-        {
           "date": "2026-06-24",
           "outages": 0,
           "totalEquipos": 3
@@ -21065,6 +21066,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 3
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 3
         }
@@ -21075,11 +21081,6 @@ export const lineDHeatmap = {
       "totalEquipos": 2,
       "days": [
         {
-          "date": "2026-06-23",
-          "outages": 1,
-          "totalEquipos": 2
-        },
-        {
           "date": "2026-06-24",
           "outages": 1,
           "totalEquipos": 2
@@ -21981,6 +21982,11 @@ export const lineDHeatmap = {
         },
         {
           "date": "2026-12-21",
+          "outages": 0,
+          "totalEquipos": 2
+        },
+        {
+          "date": "2026-12-22",
           "outages": 0,
           "totalEquipos": 2
         }
